@@ -25,7 +25,7 @@
 - `index.template.html` — `const DATA = __DATA__;` 자리 표시자 템플릿
 - `data-clinic.js` — 병의원·약국 분리 데이터
 - `routes.json` — 시내버스 노선·정류장
-- `guide/` — 검색 유입용 정적 페이지 18쪽 (탭 8 + 동 7 + 전체)
+- `guide/` — 검색 유입용 정적 페이지 17쪽 (탭 8 + 동 7 + 목록·전체)
 - `sitemap.xml` · `robots.txt` · `google62413f37cd5a3059.html`
 - `banner.jpg` · `og.jpg` — 안양예술공원·만안교 수채화풍 일러스트
 - `tools/gen_guide.py` — `index.html`의 DATA로 guide/·sitemap.xml 재생성
