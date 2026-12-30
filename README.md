@@ -2,8 +2,8 @@
 
 경기도 안양시(만안구·동안구) 생활정보 한 페이지. 2026-12-12 기준 공개 자료·지도 교차확인.
 
-- 라이브(개통 후): https://seosan-info.github.io/anyang/
-- 상단 허브: https://seosan-info.github.io/gyeonggi/?me=1
+- 라이브(개통 후): https://today-local.com/anyang/
+- 상단 허브: https://today-local.com/gyeonggi/?me=1
 
 ## 수록
 
